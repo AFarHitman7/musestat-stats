@@ -379,7 +379,7 @@
 
       <section class="sheet">
         <div class="section-bar">
-          <div><span class="label">Artists</span><h2>Supporting cast</h2></div>
+          <div><span class="label">Artists</span><h2>Top artists</h2></div>
           <span class="section-note">top five</span>
         </div>
         <ol class="mini-ranked">${a||b(`No artists yet.`)}</ol>
