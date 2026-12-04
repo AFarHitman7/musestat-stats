@@ -367,7 +367,7 @@
       <div class="panel compare-aside">
         ${v(`How it works`,`The honest version`)}
         <p><strong>Playlist:</strong> the share of distinct, identifiable tracks you have played at least once in the selected range. Unreadable entries lower the denominator, not your score.</p>
-        <p><strong>Profile:</strong> each side's top 50 artists become listening shares. The score adds the smaller share for every shared artist. Identical top lists score 100.</p>
+        <p><strong>Profile:</strong> your top 50 artists in the selected range against the profile's public all-time top 50. The score adds the smaller share for every shared artist. Identical top lists score 100.</p>
         <p class="mini-note">Not a recommendation engine. No account, no tracking, no upload of your history.</p>
         <div class="divider"></div>
         <p class="mini-note">Try the public ListenBrainz profile of someone whose taste you know, or paste a playlist you have been circling.</p>
