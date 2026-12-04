@@ -13,7 +13,7 @@
         ${e.navidrome?`<rect x="${n}" y="${d}" width="${l}" height="${u}" rx="1.5" fill="${S}"/>`:``}
         <title>${g(f)}</title>
       </g>`}).join(``),f=``;return`<div class="ribbon-wrap">
-    <svg class="ribbon" viewBox="0 0 920 ${t}" role="img" aria-label="Weekly plays, split by MusicBee and Navidrome">
+    <svg class="ribbon" viewBox="0 0 920 ${t}" role="img" aria-label="Plays over time, split by MusicBee and Navidrome">
       ${u}${d}${e.map((e,n)=>{let i=e.date.slice(0,4);return i!==f||n===0?(f=i,`<text x="${r.left+n*c}" y="${t-8}" class="axis axis-strong">${e.date.slice(0,4)}</text>`):``}).join(``)}
     </svg>
     <div class="ribbon-readout" data-readout>Hover a ${n} to inspect it.</div>
@@ -80,7 +80,7 @@
           </div>
           ${ee(a,190,i?`day`:`week`)}
           <div class="ribbon-foot">
-            <span>Peak week: ${g(te(e))}</span>
+            <span>Peak ${i?`day`:`week`}: ${g(te(e))}</span>
             <span>${u(n.active_days)} active days</span>
           </div>
         </div>
